@@ -1,0 +1,20 @@
+class Srinu{
+    void display()
+    {
+        System.out.println("Magam Venkata Srinuvasulu");
+    }
+}
+class Sumalatha extends Srinu{
+    @Override
+    void display()//Sumalatha class display method is Invokes
+    {
+        System.out.println("Magam Venkata Sumalatha");
+    }
+}
+class DynamicMethodDispatchDemo{
+    public static void main(String[] args)
+    {
+        Sumalatha s=new Sumalatha();
+        s.display();
+    }
+}
